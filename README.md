@@ -13,6 +13,7 @@ I started in programming, spent years designing interfaces, and now bring both t
 | [**ZOPO**](https://sajadparvaneh.ir/zopo/) | An Android game about speed and focus, with head-to-head play on one phone. |
 | [**TypeFlip**](https://sajadparvaneh.ir/typeflip/) | Fixes text typed in the wrong Persian or English keyboard layout with a Windows shortcut. |
 | [**Image Toolkit Pro**](https://sajadparvaneh.ir/imagetoolkit/) | A Windows utility for batch image conversion, compression, and watermarking. |
+| [**RAD Document Suite**](https://sajadparvaneh.ir/radsuite/) | A free, portable Windows PDF toolkit for PDF-to-Word conversion, Persian and English OCR, merging, and compression, with local processing and RTL support. |
 | [**Chatiba**](https://sajadparvaneh.ir/chatiba/) | A WordPress AI assistant that answers visitor questions and helps capture sales leads. |
 | [**Notico**](https://notico.ir/) | Turns meeting audio into editable notes, decisions, and action items. |
 
